@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests, linting and coverage
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and generated output
+*.log
+screenshots/eda/
+
+# Secrets and local configuration
+.env
+.streamlit/secrets.toml
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

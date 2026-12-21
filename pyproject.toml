@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "B", "C4", "SIM", "UP", "I"]
+ignore = ["B905"]  # zip() without strict= is intentional for columns/labels of different length
+
+[tool.ruff.lint.isort]
+known-first-party = ["utils"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+filterwarnings = ["ignore::DeprecationWarning"]
