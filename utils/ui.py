@@ -217,6 +217,8 @@ def render_chart(
         logger.exception("Chart '%s' failed", name)
         show_warning("This chart could not be displayed. Please try different filters.")
         return
+
+    
     st.plotly_chart(
         figure,
         use_container_width=True,
